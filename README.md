@@ -17,7 +17,9 @@
 
 ## 发布
 
-将 `index.html`、`style.css`、`site.js`、`assets/` 和使用中的 `photos/` 放在同一静态站点根目录。所有资源使用相对路径。接入主域名前，先核对现有跳转，保留百寺行记的独立子域名。
+[roambrook.com](https://roambrook.com/) 由 GitHub Pages 从 `main` 分支的根目录发布。提交改动后运行 `git push origin main`，可在 [Actions](https://github.com/Leohc92/roambrook/actions) 查看发布进度。仓库及其历史记录公开可见，只提交准备公开的照片和资料。
+
+请保留根目录的 `CNAME` 和 `.nojekyll`。Cloudflare 中，根域名的 CNAME 指向 `leohc92.github.io`（仅 DNS）。`www.roambrook.com` 跳转到主域名，[百寺行记](https://temples.roambrook.com/) 仍独立部署。
 
 ## 插画
 
